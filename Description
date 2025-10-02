@@ -1,0 +1,37 @@
+To-Do List Application (Java Swing)
+Objective
+A simple To-Do List GUI Application built with Java Swing.
+This app allows users to add and delete tasks easily using a graphical user interface.
+
+=>Tools & Technologies
+Java (JDK 8 or above)
+Swing (built-in GUI library)
+Eclipse
+
+=> Features
+* Add Tasks → Enter text in the field and click "Add Task".
+* Delete Tasks → Select a task from the list and click "Delete Task".
+* Error Handling → Alerts if no task is entered or no task is selected for deletion.
+* User-friendly Swing-based interface.
+
+=> Project Structure
+ToDoListApp.java   # Main Java file containing GUI logic
+README.md          # Project documentation
+
+=>How to Run
+1. Clone the Repository
+git clone https://github.com/your-username/todo-list-java-swing.git
+cd todo-list-java-swing
+
+2. Compile the Program
+javac ToDoListApp.java
+
+3. Run the Program
+java ToDoListApp
+
+Sample Output
+The app window opens with:
+A text field for entering tasks.
+Buttons to Add Task and Delete Task.
+
+A list box showing all tasks.
